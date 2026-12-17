@@ -89,3 +89,13 @@ body{min-width:0}
 .ranking-status{font-size:10px;line-height:1.45;color:#aeaeae;margin:0 0 8px}
 .ranking-source{font-size:10px;color:#ffcf34;text-decoration:none;display:inline-flex;align-items:center;gap:5px}
 .ranking-source:hover{text-decoration:underline}
+
+.ranking-heading span{flex:1}
+.ranking-edit{flex-shrink:0;display:grid;place-items:center;width:30px;height:30px;border:1px solid #62532b;border-radius:6px;background:#282415;color:#ffcf34}
+.ranking-edit:hover{background:#3a321b}.ranking-edit:disabled{opacity:.45;cursor:default}
+.ranking-form{display:grid;gap:8px;margin:9px 0 12px}
+.ranking-form label{display:grid;gap:5px;font-size:10px;font-weight:600;color:#ddd}
+.ranking-form input{font-size:16px;min-width:0;padding:7px}
+.ranking-form-actions{display:flex;flex-wrap:wrap;gap:6px}
+.ranking-form-actions button{flex:1;padding:8px 7px;font-size:11px}
+.ranking-error{color:#ffb5a8}

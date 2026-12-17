@@ -99,3 +99,28 @@ body{min-width:0}
 .ranking-form-actions{display:flex;flex-wrap:wrap;gap:6px}
 .ranking-form-actions button{flex:1;padding:8px 7px;font-size:11px}
 .ranking-error{color:#ffb5a8}
+
+/* Palmarés: responsive race history */
+.palmares-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-bottom:20px}
+.palmares-stats article{background:#1b1b1b;border:1px solid #373737;border-radius:12px;padding:18px;display:grid;grid-template-columns:auto 1fr;gap:8px;align-items:center;min-width:0}
+.palmares-stats article svg{color:#ffcf34;flex-shrink:0}
+.palmares-stats article span{color:#bdbdbd;font-size:12px;overflow-wrap:anywhere}
+.palmares-stats article strong{grid-column:1/-1;color:#f0f0f0;font:700 32px 'Space Grotesk',sans-serif}
+.palmares-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:12px}
+.palmares-result{display:flex;align-items:flex-start;gap:12px;background:#151515;border:1px solid #373737;border-radius:10px;padding:14px;min-width:0}
+.palmares-position{display:grid;place-items:center;gap:5px;flex-shrink:0;width:70px;background:#262626;color:#d6d6d6;border:1px solid #454545;border-radius:9px;padding:10px 4px}
+.palmares-position strong{font:700 clamp(16px,2.4vw,25px) 'Space Grotesk',sans-serif;overflow-wrap:anywhere;max-width:100%}
+.palmares-position span{font-size:8px;letter-spacing:.04em}
+.palmares-position.podium{color:#ffcf34;background:#2c2514;border-color:#6d561c}
+.palmares-position.p2{color:#e2e5e9;background:#27292c;border-color:#64666a}
+.palmares-position.p3{color:#e8a56a;background:#34251f;border-color:#72523a}
+.palmares-info{flex:1;min-width:0;overflow-wrap:anywhere}
+.palmares-info h4{margin:2px 0 10px;font-size:16px}
+.palmares-meta{display:flex;flex-wrap:wrap;gap:8px;font-size:12px;color:#bcbcbc}
+.palmares-meta span{display:inline-flex;align-items:center;gap:5px}
+.palmares-pilots{display:flex;align-items:flex-start;gap:7px;margin-top:12px;color:#bcbcbc;font-size:11px}
+.palmares-pilots svg{flex-shrink:0;color:#ffcf34}
+.palmares-pilots div{min-width:0}
+.palmares-pilots p{margin:3px 0 0;color:#eee;font-size:13px;white-space:pre-wrap;overflow-wrap:anywhere}
+.palmares-result .event-actions{display:grid;gap:5px}
+@media(max-width:680px){.palmares-stats{gap:7px;margin-bottom:12px}.palmares-stats article{grid-template-columns:1fr;padding:10px;gap:4px}.palmares-stats article span{font-size:10px}.palmares-stats article strong{font-size:24px}.palmares-result{padding:10px;gap:8px}.palmares-position{width:53px}.palmares-info h4{font-size:14px}.palmares-position span{font-size:7px}}

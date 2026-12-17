@@ -73,7 +73,7 @@ export default function SWSRanking(){
     finally{setSaving(false)}
   }
   return <section className="sws-ranking" aria-label="Clasificación SWS de LSK Racing Team">
-    <div className="ranking-heading"><Trophy size={18}/><span>CLASIFICACIÓN SWS</span><button type="button" className="ranking-edit" aria-label="Editar clasificación" title="Editar clasificación" onClick={startEdit} disabled={loading||editing||saving}><Pencil size={14}/></button></div>
+    <img className="ranking-wordmark sws-logo" src={`${import.meta.env.BASE_URL}sws-wordmark.webp`} alt="SWS · Sodi International Finals" width="1233" height="600"/><div className="ranking-heading"><Trophy size={18}/><span>CLASIFICACIÓN SWS</span><button type="button" className="ranking-edit" aria-label="Editar clasificación" title="Editar clasificación" onClick={startEdit} disabled={loading||editing||saving}><Pencil size={14}/></button></div>
     <p className="ranking-team">LSK RACING TEAM</p>
     <p className="ranking-category">España · Endurance Cup 2026</p>
     <div className="ranking-stats">

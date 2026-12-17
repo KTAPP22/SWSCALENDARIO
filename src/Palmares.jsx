@@ -68,7 +68,7 @@ export default function Palmares({ userId, onOpenMenu }) {
   return <>
     <header className="topbar">
       <button className="icon-btn menu-toggle" aria-label="Abrir menú" onClick={onOpenMenu}><Menu/></button>
-      <div><p className="eyebrow">LSK RACING TEAM</p><h1>Palmarés</h1></div>
+      <div><p className="eyebrow topbar-team">LSK RACING TEAM</p><div className="mobile-brand-logos"><img className="lsk-logo" src={`${import.meta.env.BASE_URL}lsk-wordmark.webp`} alt="LSK Racing Team" width="1447" height="581"/><img className="sws-logo" src={`${import.meta.env.BASE_URL}sws-wordmark.webp`} alt="SWS · Sodi International Finals" width="1233" height="600"/></div><h1>Palmarés</h1></div>
       <button className="primary add-top" aria-label="Registrar resultado" onClick={()=>openForm()} disabled={busy}><Plus size={18}/> Registrar resultado</button>
     </header>
     <section className="content">

@@ -272,3 +272,17 @@ input::placeholder,textarea::placeholder{color:#8794a7}
   .auth-logo-lockup .brand-mark{max-width:100px}
   .auth-partner-logos img{max-height:48px}
 }
+
+/* SWS centered in the shared application header, between heading and action. */
+.topbar.topbar-branded{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:clamp(8px,2vw,24px)}
+.topbar-branded .topbar-title{min-width:0;justify-self:start}
+.topbar-branded .topbar-sws-logo{width:clamp(99px,13vw,180px);height:auto;max-height:68px;object-fit:contain;justify-self:center;align-self:center;filter:drop-shadow(0 4px 5px #0008)}
+.topbar-branded .add-top{justify-self:end;max-width:100%;white-space:nowrap}
+@media(min-width:681px) and (max-width:1050px){.topbar-branded .topbar-sws-logo{width:clamp(92px,12vw,134px);max-height:54px}.topbar-branded h1{font-size:clamp(16px,2.1vw,22px)}}
+@media(max-width:680px),(max-height:520px) and (orientation:landscape) and (max-width:1100px){
+  .topbar.topbar-branded{grid-template-columns:auto minmax(0,1fr) auto auto;gap:8px;justify-content:stretch}
+  .topbar-branded .topbar-sws-logo{width:clamp(65px,18vw,115px);max-height:48px}
+  .topbar-branded .mobile-brand-logos{gap:0;height:18px}
+  .topbar-branded .mobile-brand-logos .lsk-logo{width:44px;max-height:18px}
+}
+@media(max-width:360px){.topbar.topbar-branded{padding-inline:10px;gap:5px}.topbar-branded .topbar-sws-logo{width:65px}.topbar-branded .topbar-title h1{font-size:14px}}

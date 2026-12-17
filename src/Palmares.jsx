@@ -66,9 +66,10 @@ export default function Palmares({ userId, onOpenMenu }) {
     finally{setBusy(false)}
   }
   return <>
-    <header className="topbar">
+    <header className="topbar topbar-branded">
       <button className="icon-btn menu-toggle" aria-label="Abrir menú" onClick={onOpenMenu}><Menu/></button>
-      <div><p className="eyebrow topbar-team">LSK RACING TEAM</p><div className="mobile-brand-logos"><img className="lsk-logo" src={`${import.meta.env.BASE_URL}lsk-wordmark.webp`} alt="LSK Racing Team" width="1447" height="581"/><img className="sws-logo" src={`${import.meta.env.BASE_URL}sws-wordmark.webp`} alt="SWS · Sodi International Finals" width="1233" height="600"/></div><h1>Palmarés</h1></div>
+      <div className="topbar-title"><p className="eyebrow topbar-team">LSK RACING TEAM</p><div className="mobile-brand-logos"><img className="lsk-logo" src={`${import.meta.env.BASE_URL}lsk-wordmark.webp`} alt="LSK Racing Team" width="1447" height="581"/></div><h1>Palmarés</h1></div>
+      <img className="sws-logo topbar-sws-logo" src={`${import.meta.env.BASE_URL}sws-wordmark.webp`} alt="SWS · Sodi International Finals" width="1233" height="600"/>
       <button className="primary add-top" aria-label="Registrar resultado" onClick={()=>openForm()} disabled={busy}><Plus size={18}/> Registrar resultado</button>
     </header>
     <section className="content">

@@ -6,6 +6,7 @@ const SOURCE = 'https://www.sodiwseries.com/es-es/rankings/global/2026/spain-c6/
 const formatNumber = new Intl.NumberFormat('es-ES',{maximumFractionDigits:2})
 const formatDate = new Intl.DateTimeFormat('es-ES',{dateStyle:'short',timeStyle:'short',timeZone:'Europe/Madrid'})
 const isValid = r => Number.isInteger(r?.position)&&r.position>0&&typeof r?.points==='number'&&Number.isFinite(r.points)&&r.points>=0&&r.updated_at&&Number.isFinite(Date.parse(r.updated_at))
+const normalizeManual = r => r ? {...r,points:r.points===null?null:Number(r.points)} : null
 const newest = (a,b) => !a||!a.updated_at||Date.parse(b?.updated_at)>=Date.parse(a.updated_at)?b:a
 export default function SWSRanking(){
   const [official,setOfficial]=useState(null)
@@ -34,7 +35,7 @@ export default function SWSRanking(){
       try{
         const {data,error}=await supabase.from('sws_ranking_manual').select('position,points,updated_at').eq('id',1).single()
         if(error)throw error
-        if(active){setManual(prev=>newest(prev,data));setManualFailed(false)}
+        if(active){setManual(prev=>newest(prev,normalizeManual(data)));setManualFailed(false)}
       }catch{if(active)setManualFailed(true)}
     }
     async function refresh(){
@@ -67,7 +68,7 @@ export default function SWSRanking(){
     try{
       const {data,error}=await supabase.from('sws_ranking_manual').update({position:pos,points:pts}).eq('id',1).select('position,points,updated_at').single()
       if(error)throw error
-      setManual(prev=>newest(prev,data));setManualFailed(false);setEditing(false);setMessage('Clasificación guardada.')
+      setManual(prev=>newest(prev,normalizeManual(data)));setManualFailed(false);setEditing(false);setMessage('Clasificación guardada.')
     }catch{setError('No se pudo guardar. Comprueba tu conexión e inténtalo de nuevo.')}
     finally{setSaving(false)}
   }

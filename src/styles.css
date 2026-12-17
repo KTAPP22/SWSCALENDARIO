@@ -69,3 +69,8 @@ body{min-width:0}
 
 /* Transparent circular logo */
 .brand-mark,.auth-art .brand-mark{background:transparent;border-radius:0}
+
+/* Monthly agenda: keep the calendar compact even in months with many races. */
+.dashboard-grid{align-items:start}
+.agenda-count{font:400 11px 'DM Sans',sans-serif;color:#a6a6a6;white-space:nowrap}
+.icon-btn:disabled,.day:disabled{opacity:.35;cursor:default}

@@ -74,3 +74,18 @@ body{min-width:0}
 .dashboard-grid{align-items:start}
 .agenda-count{font:400 11px 'DM Sans',sans-serif;color:#a6a6a6;white-space:nowrap}
 .icon-btn:disabled,.day:disabled{opacity:.35;cursor:default}
+
+/* Official SWS ranking below the season card. */
+.season-card{margin-bottom:12px}
+.sws-ranking{border:1px solid #47422b;background:linear-gradient(145deg,#242319,#181818 70%);border-radius:12px;padding:12px;margin-bottom:12px;flex-shrink:0;min-width:0}
+.ranking-heading{display:flex;align-items:center;gap:7px;color:#ffcf34;font-size:10px;font-weight:800;letter-spacing:.08em}
+.ranking-heading svg{flex-shrink:0}
+.ranking-team{font-size:12px;font-weight:800;margin:11px 0 3px;color:#f0f0f0;overflow-wrap:anywhere}
+.ranking-category{font-size:10px;margin:0;color:#a6a6a6}
+.ranking-stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin:14px 0 10px}
+.ranking-stats>div{background:#101010;border:1px solid #363636;padding:9px 6px;border-radius:7px;min-width:0}
+.ranking-stats small{color:#aaa;font-size:8px;letter-spacing:.04em;display:block}
+.ranking-stats strong{font:700 clamp(16px,1.35vw,22px) 'Space Grotesk',sans-serif;color:#ffcf34;display:block;margin-top:3px;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+.ranking-status{font-size:10px;line-height:1.45;color:#aeaeae;margin:0 0 8px}
+.ranking-source{font-size:10px;color:#ffcf34;text-decoration:none;display:inline-flex;align-items:center;gap:5px}
+.ranking-source:hover{text-decoration:underline}

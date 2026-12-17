@@ -8,13 +8,13 @@
   "theme_color": "#101010",
   "icons": [
     {
-      "src": "lsk-sws-192.png",
+      "src": "lsk-circle-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "lsk-sws-512.png",
+      "src": "lsk-circle-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"

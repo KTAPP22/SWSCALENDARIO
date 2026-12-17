@@ -66,3 +66,6 @@ body{min-width:0}
 @media(min-width:681px) and (max-width:1050px){.brand-mark{width:43px;height:43px}}
 @media(max-width:680px){.auth-art .brand-mark{width:132px;margin-bottom:14px}}
 @media(orientation:landscape) and (max-height:520px) and (min-width:640px){.auth-art .brand-mark{width:100px;margin-bottom:10px}}
+
+/* Transparent circular logo */
+.brand-mark,.auth-art .brand-mark{background:transparent;border-radius:0}
